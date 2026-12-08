@@ -3,7 +3,7 @@
   "redirects": [
     {
       "source": "/(.*)",
-      "destination": "https://kellyclarksonriddle.com/index.htm",
+      "destination": "https://kellyclarksonriddle.com",
       "permanent": true
     }
   ]
